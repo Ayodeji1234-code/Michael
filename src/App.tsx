@@ -529,9 +529,9 @@ function App() {
                 Olabisi Onabanjo University
               </h3>
 
-              <p>
-                Medical Laboratory Science
-              </p>
+             <p>
+  Medical Laboratory Science <span className="study-status">(In View)</span>
+</p>
             </div>
 
             <div className="education-item">

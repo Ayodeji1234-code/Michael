@@ -291,7 +291,7 @@ h2 em,
   justify-content: center;
   align-items: center;
   isolation: isolate;
-  left: -40px;
+  left: -140px;
 }
 
 .hero-portrait-area::before {
@@ -326,7 +326,7 @@ h2 em,
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: 60% bottom;
   z-index: 1;
 
   -webkit-mask-image: radial-gradient(
@@ -680,7 +680,7 @@ h2 em,
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 65px;
+  gap: 100px;
 }
 
 .education-grid h2 {
@@ -698,7 +698,7 @@ h2 em,
 /* Add additional separation between the two cards */
 
 .education-details + .education-details {
-  margin-top: 25px;
+  margin-top: 20px;
 }
 
 .education-label {
@@ -1118,4 +1118,28 @@ h2 em,
     order: 3;
     width: 100%;
   }
+}
+
+
+.education-details {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+}
+
+.education-item {
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--border);
+}
+
+.education-item:last-of-type {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.study-status {
+  color: var(--teal);
+  font-size: 0.85em;
+  font-weight: 600;
+  margin-left: 5px;
 }
